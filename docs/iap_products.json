@@ -1,0 +1,22 @@
+{
+  "app": "Study Planner",
+  "applicationId": "com.studyplannermng.studyplanner",
+  "remoteConfigUrl": "https://api2.blwsmartware.net/R231.json",
+  "products": {
+    "consumable": [
+      {"id": "sp_pack_1", "coins": 50},
+      {"id": "sp_pack_2", "coins": 100},
+      {"id": "sp_pack_3", "coins": 200},
+      {"id": "sp_pack_4", "coins": 350},
+      {"id": "sp_pack_5", "coins": 500},
+      {"id": "sp_pack_6", "coins": 750},
+      {"id": "sp_pack_7", "coins": 1000},
+      {"id": "sp_pack_8", "coins": 1500},
+      {"id": "sp_pack_9", "coins": 2200},
+      {"id": "sp_pack_10", "coins": 3000}
+    ],
+    "non_consumable": [
+      {"id": "sp_remove_ads", "description": "Remove ads permanently"}
+    ]
+  }
+}
